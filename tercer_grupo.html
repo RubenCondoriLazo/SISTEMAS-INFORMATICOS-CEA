@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistemas Informáticos CEA – Explicación Multimedia</title>
+<meta name="theme-color" content="#0ea5e9">
+<link rel="apple-touch-icon" href="images/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{--a:#0ea5e9;--a2:#38bdf8;--dark:#0b0f1a;--card:#131929;--card2:#1a2338;--b:rgba(255,255,255,.08);--t:#e8eaf0;--m:rgba(255,255,255,.45);--cel:rgba(56,189,248,.13)}
+body{font-family:'Inter',sans-serif;background:var(--dark);color:var(--t);min-height:100vh;overflow-x:hidden}
+
+nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:.8rem 1.4rem;border-bottom:1px solid var(--b);backdrop-filter:blur(14px);background:rgba(11,15,26,.9)}
+.logo-img{height:44px;object-fit:contain}
+.btn-back{background:rgba(255,255,255,.1);color:var(--t);padding:.4rem 1rem;border-radius:10px;font-weight:700;text-decoration:none;font-size:.8rem;transition:.2s}
+.btn-back:hover{background:rgba(255,255,255,.15)}
+
+.wrap{max-width:1100px;margin:0 auto;padding:1.5rem 1rem 4rem}
+
+/* PESTAÑAS SEMESTRE - escritorio */
+.sem-tabs{display:flex;justify-content:center;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem}
+.sem-btn{padding:.5rem 1.2rem;border-radius:20px;border:1.5px solid var(--b);background:var(--card);color:var(--m);cursor:pointer;font-weight:700;font-size:.8rem;transition:.3s}
+.sem-btn.active{border-color:var(--a2);color:var(--a2);background:var(--cel)}
+/* SELECT DESPLEGABLE - móvil */
+.mob-select{display:none;width:100%;padding:.7rem 1rem;border-radius:12px;border:1.5px solid var(--a2);background:var(--card2);color:var(--a2);font-weight:700;font-size:.95rem;margin-bottom:1.5rem;cursor:pointer;-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%2338bdf8' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center;background-color:var(--card2);padding-right:2.5rem}
+.mob-select:focus{outline:2px solid var(--a2);outline-offset:2px}
+@media(max-width:640px){
+  .sem-tabs{display:none}
+  .mob-select{display:block}
+}
+
+/* MÓDULOS */
+.mod-grid-outer{display:grid;grid-template-columns:1fr;gap:1.5rem}
+@media(min-width:640px){.mod-grid-outer{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:900px){.mod-grid-outer{grid-template-columns:repeat(3,1fr)}}
+
+.mod-card{background:var(--card2);border:1px solid var(--b);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:0.3s;cursor:pointer}
+.mod-card:hover{transform:translateY(-5px);border-color:var(--a);box-shadow:0 10px 25px rgba(14,165,233,0.15)}
+.mod-cover{width:100%;aspect-ratio:3/4;background:var(--card2);position:relative;overflow:hidden}
+.mod-cover img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.mod-card:hover .mod-cover img{transform:scale(1.03)}
+.mod-cover::after{content:'🎬 Ver materiales';position:absolute;inset:0;background:rgba(11,15,26,0.85);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.1rem;text-align:center;padding:1rem;opacity:0;pointer-events:none;transition:opacity .3s;backdrop-filter:blur(2px)}
+.mod-card:hover .mod-cover::after{opacity:1}
+.mod-info{padding:1.2rem;flex:1;text-align:center}
+.mod-title{font-size:1rem;font-weight:800;color:var(--t);line-height:1.4}
+
+/* ===== MODAL PANTALLA COMPLETA ===== */
+.modal-overlay{display:none;position:fixed;inset:0;background:var(--dark);z-index:1000;flex-direction:column}
+.modal-overlay.open{display:flex}
+
+/* Barra superior del modal */
+.modal-header{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:.6rem 1.2rem;border-bottom:1px solid var(--b);
+  background:rgba(11,15,26,.97);flex-shrink:0;
+  min-height:52px;
+}
+.modal-title{color:var(--t);font-weight:900;font-size:1rem;line-height:1.2}
+.btn-close{background:rgba(248,113,113,.15);color:#f87171;border:none;padding:.4rem .9rem;border-radius:10px;cursor:pointer;font-weight:800;transition:.2s}
+.btn-close:hover{background:rgba(248,113,113,.25)}
+
+/* Pestañas de temas - escritorio */
+.tema-tabs{
+  display:flex;gap:.5rem;flex-wrap:wrap;
+  padding:.5rem 1rem;border-bottom:1px solid var(--b);
+  background:rgba(11,15,26,.8);flex-shrink:0;
+}
+.tema-tab{
+  padding:.35rem .9rem;border-radius:20px;border:1.5px solid var(--b);
+  background:var(--card);color:var(--m);cursor:pointer;
+  font-weight:700;font-size:.78rem;transition:.3s;
+}
+.tema-tab.active{border-color:var(--a2);color:var(--a2);background:var(--cel)}
+/* Select de temas en móvil */
+.tema-select-wrap{display:none;padding:.5rem 1rem;border-bottom:1px solid var(--b);background:rgba(11,15,26,.8);flex-shrink:0}
+.tema-select-mob{width:100%;padding:.6rem 1rem;border-radius:10px;border:1.5px solid var(--a2);background:var(--card2);color:var(--a2);font-weight:700;font-size:.9rem;cursor:pointer;-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%2338bdf8' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center;background-color:var(--card2);padding-right:2.5rem}
+.tema-select-mob:focus{outline:2px solid var(--a2)}
+@media(max-width:640px){
+  .tema-tabs{display:none}
+  .tema-select-wrap{display:block}
+}
+
+/* Área de 4 materiales - ocupa TODO el espacio restante */
+.mat-area{flex:1;padding:.8rem;overflow:hidden;display:flex}
+
+/* Grid 4 materiales que llena la pantalla */
+.mat-grid{
+  display:grid;
+  gap:.8rem;
+  width:100%;
+  /* Móvil: 2x2 */
+  grid-template-columns:repeat(2,1fr);
+  grid-template-rows:repeat(2,1fr);
+}
+@media(min-width:700px){
+  /* Escritorio: 4 en fila */
+  .mat-grid{
+    grid-template-columns:repeat(4,1fr);
+    grid-template-rows:1fr;
+  }
+}
+
+.mat-btn{
+  display:flex;flex-direction:column;align-items:center;justify-content:flex-end;
+  border-radius:16px;padding:1rem .8rem 1.2rem;
+  color:var(--m);transition:.25s;gap:.5rem;text-align:center;
+  border:1px solid rgba(255,255,255,.06);
+  overflow:hidden;width:100%;height:100%;
+}
+.mat-btn:hover{transform:scale(1.02);box-shadow:0 8px 30px rgba(0,0,0,.6)}
+.mat-btn.active-mat{border-color:rgba(56,189,248,.4);cursor:pointer}
+.mat-icon{font-size:3rem;filter:drop-shadow(0 2px 8px rgba(0,0,0,.9))}
+.mat-title{
+  font-family:'Montserrat',sans-serif;
+  font-size:clamp(1.1rem,2.5vw,1.6rem);
+  font-weight:900;text-transform:uppercase;
+  color:#ef4444;text-shadow:2px 2px 6px rgba(0,0,0,1);
+  letter-spacing:1.5px;
+}
+
+/* VISOR MULTIMEDIA (PDF, Audio, Video, Presentación) */
+.media-modal{display:none;position:fixed;inset:0;background:var(--dark);z-index:2000;flex-direction:column}
+.media-modal.open{display:flex}
+.media-header{display:flex;justify-content:space-between;align-items:center;padding:.7rem 1.5rem;border-bottom:1px solid var(--b);background:rgba(11,15,26,.95);flex-shrink:0}
+.media-title-el{color:var(--t);font-weight:900;font-size:.95rem;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-right:1rem}
+.media-container{width:100%;flex:1;background:#000}
+.media-container iframe{width:100%;height:100%;border:none}
+</style>
+</head>
+<body>
+
+<nav>
+  <img src="images/logo.png" alt="CEA" class="logo-img" onerror="this.style.display='none'">
+  <a href="index.html" class="btn-back">&#x2B05; Volver al Inicio</a>
+</nav>
+
+<div class="wrap">
+  <!-- Tabs escritorio -->
+  <div class="sem-tabs" id="sem-tabs"></div>
+  <!-- Selector móvil semestres -->
+  <select class="mob-select" id="sem-select" onchange="switchSem(this.value, null)"></select>
+  <div class="mod-grid-outer" id="mods-area">
+    <p style="text-align:center;color:var(--m);grid-column:1/-1">Cargando...</p>
+  </div>
+</div>
+
+<!-- Modal: Temas + 4 Materiales pantalla completa -->
+<div class="modal-overlay" id="themes-modal">
+  <div style="width:100%;height:100%;display:flex;flex-direction:column">
+    <div class="modal-header">
+      <div class="modal-title" id="themes-title">Módulo</div>
+      <button class="btn-close" onclick="closeThemes()">&#x2B05; Volver</button>
+    </div>
+    <!-- Tabs escritorio -->
+    <div class="tema-tabs" id="tema-tabs"></div>
+    <!-- Selector móvil temas -->
+    <div class="tema-select-wrap">
+      <select class="tema-select-mob" id="tema-select" onchange="selectTema(this.value, null)"></select>
+    </div>
+    <div class="mat-area">
+      <div class="mat-grid" id="mat-grid"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal: Visor Multimedia -->
+<div class="media-modal" id="media-modal">
+  <div style="width:100%;height:100%;display:flex;flex-direction:column">
+    <div class="media-header">
+      <div class="media-title-el" id="media-title-el">Visor Multimedia</div>
+      <div style="display:flex;gap:.5rem">
+        <a href="#" id="media-dl" target="_blank" class="btn-back" style="background:var(--a);color:#fff;display:flex;align-items:center;padding:.35rem .9rem">&#x1F5D7; Abrir en Drive</a>
+        <button class="btn-close" onclick="closeMedia()">&#x2B05; Cerrar</button>
+      </div>
+    </div>
+    <div class="media-container">
+      <iframe id="media-frame" src=""></iframe>
+    </div>
+  </div>
+</div>
+
+<script src="js/caratulas_db.js"></script>
+<script>
+var currentSemIdx = 0;
+var currentTemas = [];
+
+function renderTabs() {
+  var el = document.getElementById('sem-tabs');
+  var sel = document.getElementById('sem-select');
+  var html = ''; var selHtml = '';
+  for (var i = 0; i < CARATULAS_DB.length; i++) {
+    var name = CARATULAS_DB[i].nombre.split('\u2013')[0].trim() || CARATULAS_DB[i].nombre;
+    html += '<button class="sem-btn ' + (i===0?'active':'') + '" onclick="switchSem(' + i + ',this)">' + name + '</button>';
+    selHtml += '<option value="' + i + '">' + name + '</option>';
+  }
+  el.innerHTML = html;
+  sel.innerHTML = selHtml;
+}
+
+function switchSem(idx, btn) {
+  idx = parseInt(idx);
+  document.querySelectorAll('.sem-btn').forEach(function(b){b.classList.remove('active')});
+  if (btn) btn.classList.add('active');
+  var sel = document.getElementById('sem-select');
+  if (sel) sel.value = idx;
+  currentSemIdx = idx;
+  renderMods();
+}
+
+function renderMods() {
+  var area = document.getElementById('mods-area');
+  var sem = CARATULAS_DB[currentSemIdx];
+  if (!sem || sem.modulos.length === 0) {
+    area.innerHTML = '<p style="text-align:center;color:var(--m);grid-column:1/-1">No hay módulos aún.</p>';
+    return;
+  }
+  var html = '';
+  for (var mi = 0; mi < sem.modulos.length; mi++) {
+    var mod = sem.modulos[mi];
+    var num = ''; var titulo = mod.nombre;
+    if (mod.nombre.indexOf('_') !== -1) {
+      var parts = mod.nombre.split('_'); num = parts[0].trim(); titulo = parts.slice(1).join('_').trim();
+    }
+    var imgHtml = mod.imagen
+      ? '<img src="' + mod.imagen + '" loading="lazy">'
+      : '<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:var(--m)">Sin Imagen</div>';
+    var numHtml = num ? '<div style="color:var(--a2);font-weight:900;font-size:.85rem;letter-spacing:1px;margin-bottom:.3rem">' + num + '</div>' : '';
+    html += '<div class="mod-card" onclick="openModule(' + currentSemIdx + ',' + mi + ')">'
+          + '<div class="mod-cover">' + imgHtml + '</div>'
+          + '<div class="mod-info">' + numHtml + '<div class="mod-title">' + titulo + '</div></div>'
+          + '</div>';
+  }
+  area.innerHTML = html;
+}
+
+function openModule(semIdx, modIdx) {
+  var mod = CARATULAS_DB[semIdx].modulos[modIdx];
+  var num = ''; var titulo = mod.nombre;
+  if (mod.nombre.indexOf('_') !== -1) {
+    var parts = mod.nombre.split('_'); num = parts[0].trim(); titulo = parts.slice(1).join('_').trim();
+  }
+  document.getElementById('themes-title').innerHTML = num
+    ? '<span style="color:var(--a2);font-size:.8rem;letter-spacing:1px;margin-right:.4rem">' + num + '</span>' + titulo
+    : titulo;
+
+  currentTemas = mod.temas || [];
+
+  // Generar pestañas de temas
+  var tabsEl = document.getElementById('tema-tabs');
+  var temaSel = document.getElementById('tema-select');
+  if (currentTemas.length === 0) {
+    tabsEl.innerHTML = '<span style="color:var(--m);font-size:.85rem">Sin temas disponibles</span>';
+    temaSel.innerHTML = '<option>Sin temas</option>';
+    renderMateriales(0);
+  } else {
+    var tabsHtml = ''; var selHtml = '';
+    for (var i = 0; i < currentTemas.length; i++) {
+      var fn = currentTemas[i].titulo.replace('.pdf','').replace('.PDF','');
+      var tM = fn.match(/TEMA\s*\d+/i);
+      var tNum = tM ? tM[0] : ('Tema ' + (i+1));
+      var cleanN = fn.replace(/TEMA\s*\d+\.\s*/i,'').trim();
+      var label = tNum + ' - ' + cleanN;
+      tabsHtml += '<button class="tema-tab ' + (i===0?'active':'') + '" onclick="selectTema(' + i + ',this)">' + label + '</button>';
+      selHtml += '<option value="' + i + '">' + label + '</option>';
+    }
+    tabsEl.innerHTML = tabsHtml;
+    temaSel.innerHTML = selHtml;
+    temaSel.value = 0;
+    renderMateriales(0);
+  }
+
+  document.getElementById('themes-modal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function selectTema(idx, btn) {
+  idx = parseInt(idx);
+  document.querySelectorAll('.tema-tab').forEach(function(b){b.classList.remove('active')});
+  if (btn) btn.classList.add('active');
+  var sel = document.getElementById('tema-select');
+  if (sel) sel.value = idx;
+  renderMateriales(idx);
+}
+
+function renderMateriales(tIdx) {
+  var grid = document.getElementById('mat-grid');
+  if (!currentTemas || !currentTemas[tIdx]) {
+    grid.innerHTML = '<p style="color:var(--m);grid-column:1/-1;text-align:center;padding:2rem">Sin material disponible</p>';
+    return;
+  }
+  var tema = currentTemas[tIdx];
+  var imgPath = tema.imagen || '';
+  var pdfPath = tema.pdf || ''; // Teoría
+  // Los otros materiales usarán el mismo pdfPath temporalmente como demostración, 
+  // O podemos verificar si existen: tema.presentacion, tema.audio, tema.video
+  var presPath = tema.presentacion || '';
+  var audioPath = tema.audio || '';
+  var videoPath = tema.video || '';
+  var filename = tema.titulo.replace('.pdf','').replace('.PDF','');
+
+  var tipos = [
+    {id:'teoria',       lbl:'Teor\u00eda',       ico:'&#x1F4C4;', path: pdfPath},
+    {id:'presentacion', lbl:'Presentaci\u00f3n', ico:'&#x1F4CA;', path: presPath},
+    {id:'audio',        lbl:'Audio',             ico:'&#x1F3B5;', path: audioPath},
+    {id:'video',        lbl:'Video',             ico:'&#x1F3A5;', path: videoPath}
+  ];
+
+  var html = '';
+  for (var ti = 0; ti < tipos.length; ti++) {
+    var tipo = tipos[ti];
+    var isActive = !!tipo.path;
+    var bgImg = imgPath;
+    if (tipo.id === 'presentacion') bgImg = 'images/Presentacion.png';
+    if (tipo.id === 'audio')        bgImg = 'images/Audio.png';
+    if (tipo.id === 'video')        bgImg = 'images/Video.png';
+
+    var bgStyle = '';
+    if (bgImg) {
+      bgStyle = isActive
+        ? 'background:linear-gradient(rgba(14,165,233,0.3),rgba(11,15,26,0.55)),url(\'' + bgImg + '\') center/cover no-repeat;border-color:var(--a);box-shadow:0 4px 20px rgba(14,165,233,0.3);'
+        : 'background:linear-gradient(rgba(11,15,26,0.5),rgba(11,15,26,0.5)),url(\'' + bgImg + '\') center/cover no-repeat;';
+    }
+
+    var oc = '';
+    if (isActive) {
+      oc = ' onclick="openMedia(event,\'' + tipo.path.replace(/'/g,"\\'") + '\',\'' + filename.replace(/'/g,"\\'") + ' - ' + tipo.lbl + '\')"';
+    }
+
+    html += '<div class="mat-btn ' + (isActive?'active-mat':'') + '" style="' + bgStyle + 'cursor:' + (isActive?'pointer':'default') + '"' + oc + '>'
+          + '<div class="mat-icon">' + tipo.ico + '</div>'
+          + '<div class="mat-title">' + tipo.lbl + '</div>'
+          + '</div>';
+  }
+  grid.innerHTML = html;
+}
+
+function closeThemes() {
+  document.getElementById('themes-modal').classList.remove('open');
+  document.body.style.overflow = 'auto';
+}
+
+function openMedia(e, url, title) {
+  if (e) e.preventDefault();
+  document.getElementById('media-title-el').textContent = title;
+  document.getElementById('media-frame').src = url;
+  document.getElementById('media-dl').href = url;
+  document.getElementById('media-modal').classList.add('open');
+}
+
+function closeMedia() {
+  document.getElementById('media-modal').classList.remove('open');
+  document.getElementById('media-frame').src = '';
+}
+
+window.addEventListener('DOMContentLoaded', function() {
+  if (typeof CARATULAS_DB !== 'undefined') {
+    renderTabs();
+    renderMods();
+  } else {
+    document.getElementById('mods-area').innerHTML = '<p style="text-align:center;color:red;grid-column:1/-1">Error: No se carg\u00f3 la base de datos.</p>';
+  }
+});
+</script>
+</body>
+</html>
