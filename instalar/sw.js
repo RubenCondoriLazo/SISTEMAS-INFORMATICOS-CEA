@@ -1,7 +1,12 @@
-const CACHE_NAME = 'app-cache-v3';
+const CACHE_NAME = 'app-cache-v4';
 const urlsToCache = [
   '/',
   '/index.html',
+  '/carrera.html',
+  '/css/styles.css',
+  '/js/icons.js',
+  '/js/catalogo.js',
+  '/data/catalogo.json',
   '/instalar/pwa.js',
   '/instalar/icon-192.png',
   '/instalar/icon-512.png'
@@ -10,32 +15,30 @@ const urlsToCache = [
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
-      .then((cache) => {
-        console.log('[SW] Cache abierto');
-        return cache.addAll(urlsToCache.map(url => new Request(url, {cache: 'reload'})));
-      })
+      .then((cache) => cache.addAll(urlsToCache.map(url => new Request(url, { cache: 'reload' }))))
       .catch(err => console.error('[SW] Error al cachear:', err))
   );
 });
 
 self.addEventListener('fetch', (event) => {
+  if (event.request.method !== 'GET') return;
   event.respondWith(
-    caches.match(event.request)
-      .then(response => response || fetch(event.request))
+    fetch(event.request)
+      .then((networkRes) => {
+        if (networkRes && networkRes.status === 200 && event.request.url.startsWith(self.location.origin)) {
+          const clone = networkRes.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+        }
+        return networkRes;
+      })
+      .catch(() => caches.match(event.request))
   );
 });
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
-    caches.keys().then(cacheNames => {
-      return Promise.all(
-        cacheNames.map(cache => {
-          if (cache !== CACHE_NAME) {
-            console.log('[SW] Eliminando cache viejo:', cache);
-            return caches.delete(cache);
-          }
-        })
-      );
-    })
+    caches.keys().then(cacheNames => Promise.all(
+      cacheNames.map(cache => (cache !== CACHE_NAME ? caches.delete(cache) : null))
+    ))
   );
 });

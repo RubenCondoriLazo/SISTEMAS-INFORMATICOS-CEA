@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrera Técnica — EduConnectRubén</title>
+  <meta name="description" content="Plan de estudios por semestres, salida laboral rápida, nota responsable y acceso directo a Google Drive.">
+  <link rel="manifest" href="instalar/manifest.json">
+  <meta name="theme-color" content="#991b1b">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="apple-touch-icon" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand" aria-label="Inicio EduConnectRubén">
+        <img src="images/logo.png" alt="Escudo" class="brand-logo" onerror="this.style.display='none'">
+        <div class="brand-text">
+          <span class="brand-name">EduConnectRubén</span>
+          <span class="brand-sub">Catálogo de 16 Carreras</span>
+        </div>
+      </a>
+
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+        <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/>
+        </svg>
+      </button>
+
+      <nav class="nav-links" id="nav-links" aria-label="Navegación principal">
+        <a href="index.html#carreras" class="nav-link active">Todas las carreras</a>
+        <a href="public.html" class="nav-link">Descargas PDF</a>
+        <a href="tercer_grupo.html" class="nav-link">Multimedia</a>
+        <a href="login.html" class="nav-link nav-link--primary">Aulas Virtuales</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="career-detail-root">
+    <nav class="breadcrumb" id="career-breadcrumb" aria-label="Ruta de navegación">
+      <a href="index.html">Inicio</a>
+    </nav>
+
+    <div id="career-content">
+      <div class="empty-state">Cargando información de la carrera...</div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <h3>Academia Educativa «EduConnectRubén»</h3>
+        <p class="footer-quote">
+          «Educar gratis no reduce el valor del conocimiento: lo multiplica en cada hogar, cada taller y cada negocio que nace con él.»
+        </p>
+      </div>
+      <div class="footer-meta">
+        <div><strong>Fundador y Autor:</strong> Prof. Rubén Condori Lazo</div>
+        <div><strong>Estándar de código:</strong> <code>[CARRERA]-S[1..4]-M[1..5]-T[0..4]</code></div>
+        <div><strong>Edición Oficial 2026 · Bolivia</strong></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/icons.js"></script>
+  <script src="js/catalogo.js"></script>
+  <script src="./instalar/pwa.js"></script>
+</body>
+</html>

@@ -1,0 +1,454 @@
+{
+  "academia": {
+    "nombre": "EduConnectRubén",
+    "nombreCompleto": "Academia Educativa \"EduConnectRubén\"",
+    "subtitulo": "Catálogo Oficial de 16 Carreras Técnicas",
+    "edicion": "Edición Oficial 2026",
+    "fundador": "Prof. Rubén Condori Lazo",
+    "pais": "Bolivia",
+    "lema": "Educación 100% gratuita · Hasta Nivel Técnico Medio II",
+    "cita": "Educar gratis no reduce el valor del conocimiento: lo multiplica en cada hogar, cada taller y cada negocio que nace con él.",
+    "totales": {
+      "areas": 4,
+      "carreras": 16,
+      "semestres": 64,
+      "modulos": 320,
+      "temas": 1600
+    }
+  },
+  "coloresModulo": [
+    { "orden": 1, "romano": "I",   "nombre": "Rojo",            "hex": "#b91c1c", "fondo": "#fef2f2" },
+    { "orden": 2, "romano": "II",  "nombre": "Amarillo bronce", "hex": "#b45309", "fondo": "#fffbeb" },
+    { "orden": 3, "romano": "III", "nombre": "Verde",           "hex": "#15803d", "fondo": "#f0fdf4" },
+    { "orden": 4, "romano": "IV",  "nombre": "Azul",            "hex": "#1d4ed8", "fondo": "#eff6ff" },
+    { "orden": 5, "romano": "V",   "nombre": "Violeta",         "hex": "#6d28d9", "fondo": "#f5f3ff" }
+  ],
+  "momentos": [
+    { "orden": 1, "nombre": "Teoría",      "descripcion": "Conceptos clave y base del tema",          "icono": "book-open" },
+    { "orden": 2, "nombre": "Práctica",    "descripcion": "Ejercicios guiados paso a paso",           "icono": "wrench" },
+    { "orden": 3, "nombre": "Valoración",  "descripcion": "Reflexión, quiz y autoevaluación",         "icono": "check-circle" },
+    { "orden": 4, "nombre": "Producción",  "descripcion": "Resultado real listo para aplicar o vender","icono": "rocket" }
+  ],
+  "recursosDrive": [
+    {
+      "titulo": "Carpeta Raíz — Academia EduConnectRubén",
+      "descripcion": "Contiene 00 - Extras y las 16 carpetas oficiales de carrera.",
+      "url": "https://drive.google.com/drive/folders/1vpRTxXFshxmZ8HoM9ezbFevo8T29r5tx",
+      "icono": "folder-open"
+    },
+    {
+      "titulo": "00 - Extras y Documentos Maestros",
+      "descripcion": "Catálogo de 16 carreras (PDF + Google Doc) e Índice Maestro.",
+      "url": "https://drive.google.com/drive/folders/13UQpv6dWJmt3jMSpvz9Uv4rCbhc1CiQA",
+      "icono": "file-text"
+    },
+    {
+      "titulo": "01 - Plantillas Maestras",
+      "descripcion": "5 colores estándar y carátulas v3 reutilizables.",
+      "url": "https://drive.google.com/drive/folders/10Qqx1ErNboIVERdeai1FRxvteQjAqhwQ",
+      "icono": "layout-template"
+    },
+    {
+      "titulo": "02 - Identidad Visual",
+      "descripcion": "Escudo oficial, íconos de 4 Momentos y portadas.",
+      "url": "https://drive.google.com/drive/folders/1Zwt39Y4_kMdoTf8D8mN7f7XTbFZf9OnR",
+      "icono": "palette"
+    },
+    {
+      "titulo": "03 - Guías y Estándar Editorial",
+      "descripcion": "Reglas de nomenclatura, audios ElevenLabs y uso en app.",
+      "url": "https://drive.google.com/drive/folders/1f83VHYCKjre6ZlpGm75fyd9DiCir0ewq",
+      "icono": "book-marked"
+    },
+    {
+      "titulo": "01 [IA] Edición Oficial Publicada",
+      "descripcion": "282 archivos completos de Inteligencia Artificial (4 semestres).",
+      "url": "https://drive.google.com/drive/folders/1tI5D5XzufiKxeQO1EyauBQLwyMLN42Br",
+      "icono": "sparkles",
+      "destacado": true
+    }
+  ],
+  "areas": [
+    {
+      "id": "A",
+      "nombre": "Área A — Tecnología y Sistemas",
+      "nombreCorto": "Tecnología y Sistemas",
+      "descripcion": "Software, IA, infraestructura y seguridad digital",
+      "color": "#1e3a8a",
+      "colorSuave": "#eff6ff",
+      "colorBorde": "#bfdbfe",
+      "icono": "cpu"
+    },
+    {
+      "id": "B",
+      "nombre": "Área B — Negocios, Oficina y Educación",
+      "nombreCorto": "Negocios y Educación",
+      "descripcion": "Ventas, finanzas, gestión y formación infantil",
+      "color": "#854d0e",
+      "colorSuave": "#fefce8",
+      "colorBorde": "#fde68a",
+      "icono": "briefcase"
+    },
+    {
+      "id": "C",
+      "nombre": "Área C — Oficios Técnicos de Alta Demanda",
+      "nombreCorto": "Oficios Técnicos",
+      "descripcion": "Talleres, energía solar, alimentos y estética",
+      "color": "#166534",
+      "colorSuave": "#f0fdf4",
+      "colorBorde": "#bbf7d0",
+      "icono": "wrench"
+    },
+    {
+      "id": "D",
+      "nombre": "Área D — Creatividad, Bienestar y Cuidado",
+      "nombreCorto": "Creatividad y Bienestar",
+      "descripcion": "Audio, video, mascotas y bienestar físico",
+      "color": "#86198f",
+      "colorSuave": "#fdf4ff",
+      "colorBorde": "#f5d0fe",
+      "icono": "palette"
+    }
+  ],
+  "carreras": [
+    {
+      "numero": "01",
+      "codigo": "IA",
+      "area": "A",
+      "nombre": "Inteligencia Artificial",
+      "nombreCorto": "Inteligencia Artificial",
+      "icono": "bot",
+      "estado": "lista",
+      "estadoLabel": "LISTA",
+      "badgeDetalle": "282 archivos publicados",
+      "enfoque": "Fundamentos de IA, APIs, RAG, MCP, agentes (Antigravity), Git, creación con Flow/CapCut, automatización No-Code y consultoría.",
+      "ingresosRapidos": "Asistencia digital, contenido IA, catálogos web, automatizaciones y consultoría para pymes.",
+      "notaResponsable": "",
+      "driveUrl": "https://drive.google.com/drive/folders/1cvZIP6k-aGdwEF0d8XYELGu0U9OcKR9X",
+      "driveArchivosUrl": "https://drive.google.com/drive/folders/1tI5D5XzufiKxeQO1EyauBQLwyMLN42Br",
+      "resumenPublicado": "Edición Oficial ya publicada: 282 archivos (20 libros PDF + 20 Google Docs + 100 temas + 20 carátulas + catálogo).",
+      "semestres": [
+        { "num": 1, "nivel": "Básico",   "titulo": "S1 — Básico",   "resumen": "Fundamentos, Agentes y Git" },
+        { "num": 2, "nivel": "Auxiliar", "titulo": "S2 — Auxiliar", "resumen": "Docs, Flow y CapCut" },
+        { "num": 3, "nivel": "Medio I",  "titulo": "S3 — Medio I",  "resumen": "Marketing y Video Pro" },
+        { "num": 4, "nivel": "Medio II", "titulo": "S4 — Medio II", "resumen": "No-Code, Web y Agentes" }
+      ]
+    },
+    {
+      "numero": "02",
+      "codigo": "SIS",
+      "area": "A",
+      "nombre": "Sistemas Informáticos",
+      "nombreCorto": "Sistemas Informáticos",
+      "icono": "monitor-cog",
+      "estado": "ola1",
+      "estadoLabel": "OLA 1",
+      "badgeDetalle": "Malla base en la app",
+      "enfoque": "Hardware/SO, bases de datos SQL, análisis de sistemas, software de inventario/ventas (POS), redes empresariales y nube.",
+      "ingresosRapidos": "Soporte de sistemas, implementación de control de caja/stock para tiendas y soporte TI.",
+      "notaResponsable": "Respaldos periódicos, protección de contraseñas y privacidad de clientes.",
+      "driveUrl": "https://drive.google.com/drive/folders/10GuadCJ1GGSzFYCXjf9_LssGuUXovML_",
+      "dataArchivo": "data/carreras/SIS.json",
+      "semestres": [
+        { "num": 1, "nivel": "Básico",   "titulo": "S1 — Básico",   "resumen": "Fundamentos y Ofimática TI" },
+        { "num": 2, "nivel": "Auxiliar", "titulo": "S2 — Auxiliar", "resumen": "Bases de Datos y SQL" },
+        { "num": 3, "nivel": "Medio I",  "titulo": "S3 — Medio I",  "resumen": "Sistemas POS y Redes" },
+        { "num": 4, "nivel": "Medio II", "titulo": "S4 — Medio II", "resumen": "Nube, Seguridad y Proyecto" }
+      ]
+    },
+    {
+      "numero": "03",
+      "codigo": "PRG",
+      "area": "A",
+      "nombre": "Programación, Web y Apps Móviles",
+      "nombreCorto": "Programación y Apps",
+      "icono": "code-2",
+      "estado": "ola1",
+      "estadoLabel": "OLA 1",
+      "badgeDetalle": "Próximamente · Ola 1",
+      "enfoque": "Lógica de programación, HTML/CSS/JS, bases de datos, backend sencillo, tiendas online y aplicaciones móviles prácticas.",
+      "ingresosRapidos": "Sitios web, landing pages, tiendas con pedido por WhatsApp, sistemas web y apps freelance.",
+      "notaResponsable": "Buenas prácticas de seguridad web y gestión responsable de credenciales.",
+      "driveUrl": "https://drive.google.com/drive/folders/1b44WQdM1ex8lNoQGoXxBg86HN3FaChEx",
+      "semestres": [
+        { "num": 1, "nivel": "Básico",   "titulo": "S1 — Básico",   "resumen": "Lógica y HTML/CSS/JS" },
+        { "num": 2, "nivel": "Auxiliar", "titulo": "S2 — Auxiliar", "resumen": "Frontend y Sitios Móviles" },
+        { "num": 3, "nivel": "Medio I",  "titulo": "S3 — Medio I",  "resumen": "Backend, APIs y Datos" },
+        { "num": 4, "nivel": "Medio II", "titulo": "S4 — Medio II", "resumen": "Apps Móviles y Despliegue" }
+      ]
+    },
+    {
+      "numero": "04",
+      "codigo": "SRC",
+      "area": "A",
+      "nombre": "Soporte Técnico, Redes y Cámaras (CCTV)",
+      "nombreCorto": "Soporte, Redes y CCTV",
+      "icono": "cctv",
+      "estado": "ola1",
+      "estadoLabel": "OLA 1",
+      "badgeDetalle": "Próximamente · Ola 1",
+      "enfoque": "Mantenimiento de PC/laptops, reparación básica de celulares, cableado estructurado, WiFi y montaje de cámaras CCTV.",
+      "ingresosRapidos": "Taller técnico, formateo/reparación a domicilio, redes para oficinas e instalación de cámaras.",
+      "notaResponsable": "Prevención eléctrica, uso de pulsera antiestática y respeto a la privacidad en CCTV.",
+      "driveUrl": "https://drive.google.com/drive/folders/1iP2x_MKumOCmyVy4WDZtyrblRHWgY74_",
+      "semestres": [
+        { "num": 1, "nivel": "Básico",   "titulo": "S1 — Básico",   "resumen": "PC, Diagnóstico y Redes" },
+        { "num": 2, "nivel": "Auxiliar", "titulo": "S2 — Auxiliar", "resumen": "Soporte Celulares y WiFi" },
+        { "num": 3, "nivel": "Medio I",  "titulo": "S3 — Medio I",  "resumen": "Cámaras CCTV y Grabadores" },
+        { "num": 4, "nivel": "Medio II", "titulo": "S4 — Medio II", "resumen": "Seguridad, Alarmas y Negocio" }
+      ]
+    },
+    {
+      "numero": "05",
+      "codigo": "MDG",
+      "area": "B",
+      "nombre": "Marketing Digital, Diseño y Ventas Online",
+      "nombreCorto": "Marketing y Ventas",
+      "icono": "megaphone",
+      "estado": "ola1",
+      "estadoLabel": "OLA 1",
+      "badgeDetalle": "Próximamente · Ola 1",
+      "enfoque": "Identidad visual, diseño para redes, copywriting persuasivo, campañas pagadas, embudos WhatsApp y analítica básica.",
+      "ingresosRapidos": "Manejo de redes para negocios locales, paquetes de volantes/videos y ventas digitales.",
+      "notaResponsable": "Publicidad honesta, derechos de autor y transparencia con clientes.",
+      "driveUrl": "https://drive.google.com/drive/folders/1yiSGGd8HJBt--jg9-ZfPaY7L9u-faJmF",
+      "semestres": [
+        { "num": 1, "nivel": "Básico",   "titulo": "S1 — Básico",   "resumen": "Marca y Diseño Digital" },
+        { "num": 2, "nivel": "Auxiliar", "titulo": "S2 — Auxiliar", "resumen": "Redes y Contenido Móvil" },
+        { "num": 3, "nivel": "Medio I",  "titulo": "S3 — Medio I",  "resumen": "Anuncios y Copywriting" },
+        { "num": 4, "nivel": "Medio II", "titulo": "S4 — Medio II", "resumen": "Embudos, Métricas y Agencia" }
+      ]
+    },
+    {
+      "numero": "06",
+      "codigo": "CON",
+      "area": "B",
+      "nombre": "Contabilidad, Finanzas y Gestión de Negocios",
+      "nombreCorto": "Contabilidad y Finanzas",
+      "icono": "calculator",
+      "estado": "ola1",
+      "estadoLabel": "OLA 1",
+      "badgeDetalle": "Próximamente · Ola 1",
+      "enfoque": "Contabilidad básica, caja chica, costos y precios, facturación/impuestos prácticos, hojas de cálculo y presupuestos pyme.",
+      "ingresosRapidos": "Asistente contable, orden de costos para emprendimientos y control financiero de tiendas.",
+      "notaResponsable": "Material educativo; declaraciones fiscales oficiales deben validarse con contador habilitado.",
+      "driveUrl": "https://drive.google.com/drive/folders/1Pk-y2227V1giKBs0J_MzupFsj3Cu4bop",
+      "semestres": [
+        { "num": 1, "nivel": "Básico",   "titulo": "S1 — Básico",   "resumen": "Registros y Caja Diaria" },
+        { "num": 2, "nivel": "Auxiliar", "titulo": "S2 — Auxiliar", "resumen": "Costos, Precios y Excel" },
+        { "num": 3, "nivel": "Medio I",  "titulo": "S3 — Medio I",  "resumen": "Contabilidad e Impuestos" },
+        { "num": 4, "nivel": "Medio II", "titulo": "S4 — Medio II", "resumen": "Finanzas Pyme e Informes" }
+      ]
+    },
+    {
+      "numero": "07",
+      "codigo": "ADM",
+      "area": "B",
+      "nombre": "Secretariado Ejecutivo y Oficina Digital",
+      "nombreCorto": "Secretariado Digital",
+      "icono": "file-spreadsheet",
+      "estado": "ola3",
+      "estadoLabel": "OLA 3",
+      "badgeDetalle": "Próximamente · Ola 3",
+      "enfoque": "Redacción comercial, Word/Docs y PDF profesionales, archivo digital, atención al cliente, agenda y gestión de oficina.",
+      "ingresosRapidos": "Secretariado, asistencia administrativa virtual/presencial y elaboración de documentos.",
+      "notaResponsable": "Confidencialidad de documentos y trato respetuoso al público.",
+      "driveUrl": "https://drive.google.com/drive/folders/1Gqjrlx9PoDMB2cSYQlm2D8f-pMkAstyL",
+      "semestres": [
+        { "num": 1, "nivel": "Básico",   "titulo": "S1 — Básico",   "resumen": "Redacción y Atención" },
+        { "num": 2, "nivel": "Auxiliar", "titulo": "S2 — Auxiliar", "resumen": "Word, PDF y Presentaciones" },
+        { "num": 3, "nivel": "Medio I",  "titulo": "S3 — Medio I",  "resumen": "Archivo y Gestión de Oficina" },
+        { "num": 4, "nivel": "Medio II", "titulo": "S4 — Medio II", "resumen": "Asistencia Ejecutiva Digital" }
+      ]
+    },
+    {
+      "numero": "08",
+      "codigo": "PAR",
+      "area": "B",
+      "nombre": "Educación Parvularia y Cuidado Infantil",
+      "nombreCorto": "Educación Parvularia",
+      "icono": "blocks",
+      "estado": "ola2",
+      "estadoLabel": "OLA 2",
+      "badgeDetalle": "Próximamente · Ola 2",
+      "enfoque": "Desarrollo infantil, estimulación temprana, juegos didácticos, lectura de cuentos, material reciclable y rutinas de aula.",
+      "ingresosRapidos": "Apoyo en guarderías/kínders, cuidado infantil responsable y venta de material didáctico.",
+      "notaResponsable": "Prevención de accidentes, higiene infantil y protocolos de protección del menor.",
+      "driveUrl": "https://drive.google.com/drive/folders/1GHX1F3SzYjlnogpQb4_mZBkzaKQWLAJE",
+      "semestres": [
+        { "num": 1, "nivel": "Básico",   "titulo": "S1 — Básico",   "resumen": "Desarrollo y Cuidado" },
+        { "num": 2, "nivel": "Auxiliar", "titulo": "S2 — Auxiliar", "resumen": "Estimulación y Juego" },
+        { "num": 3, "nivel": "Medio I",  "titulo": "S3 — Medio I",  "resumen": "Didáctica y Material Lúdico" },
+        { "num": 4, "nivel": "Medio II", "titulo": "S4 — Medio II", "resumen": "Planificación y Apoyo en Aula" }
+      ]
+    },
+    {
+      "numero": "09",
+      "codigo": "ELE",
+      "area": "C",
+      "nombre": "Electricidad Domiciliaria y Energía Solar",
+      "nombreCorto": "Electricidad y Solar",
+      "icono": "zap",
+      "estado": "ola3",
+      "estadoLabel": "OLA 3",
+      "badgeDetalle": "Próximamente · Ola 3",
+      "enfoque": "Fundamentos eléctricos, seguridad, circuitos domiciliarios, tableros, iluminación LED, protecciones y energía solar básica.",
+      "ingresosRapidos": "Mantenimiento eléctrico domiciliario, cambio de luminarias y montaje solar básico.",
+      "notaResponsable": "Riesgo eléctrico: trabajar siempre sin tensión, con EPP y supervisión práctica real.",
+      "driveUrl": "https://drive.google.com/drive/folders/10SY8mAJ4GOL-Q4NeslLJPngOQegVdkzx",
+      "semestres": [
+        { "num": 1, "nivel": "Básico",   "titulo": "S1 — Básico",   "resumen": "Fundamentos y Seguridad" },
+        { "num": 2, "nivel": "Auxiliar", "titulo": "S2 — Auxiliar", "resumen": "Circuitos e Iluminación" },
+        { "num": 3, "nivel": "Medio I",  "titulo": "S3 — Medio I",  "resumen": "Tableros y Protecciones" },
+        { "num": 4, "nivel": "Medio II", "titulo": "S4 — Medio II", "resumen": "Energía Solar Domiciliaria" }
+      ]
+    },
+    {
+      "numero": "10",
+      "codigo": "TXT",
+      "area": "C",
+      "nombre": "Confección Textil, Patronaje y Moda",
+      "nombreCorto": "Confección y Moda",
+      "icono": "scissors",
+      "estado": "ola2",
+      "estadoLabel": "OLA 2",
+      "badgeDetalle": "Próximamente · Ola 2",
+      "enfoque": "Uso seguro de máquina de coser, arreglos, toma de medidas, patronaje base, confección de uniformes y ropa deportiva.",
+      "ingresosRapidos": "Taller de composturas, uniformes escolares/deportivos, pedidos por catálogo y marca propia.",
+      "notaResponsable": "Cuidado con agujas, cuchillas y planchas; buena postura y ventilación.",
+      "driveUrl": "https://drive.google.com/drive/folders/1360RxT5aEmrOYi82FEywEgxXtf7uXdxK",
+      "semestres": [
+        { "num": 1, "nivel": "Básico",   "titulo": "S1 — Básico",   "resumen": "Máquinas y Arreglos" },
+        { "num": 2, "nivel": "Auxiliar", "titulo": "S2 — Auxiliar", "resumen": "Medidas y Patronaje Base" },
+        { "num": 3, "nivel": "Medio I",  "titulo": "S3 — Medio I",  "resumen": "Prendas y Ropa Deportiva" },
+        { "num": 4, "nivel": "Medio II", "titulo": "S4 — Medio II", "resumen": "Producción, Costos y Taller" }
+      ]
+    },
+    {
+      "numero": "11",
+      "codigo": "GAS",
+      "area": "C",
+      "nombre": "Gastronomía, Repostería y Negocio de Comida",
+      "nombreCorto": "Gastronomía y Repostería",
+      "icono": "chef-hat",
+      "estado": "ola2",
+      "estadoLabel": "OLA 2",
+      "badgeDetalle": "Próximamente · Ola 2",
+      "enfoque": "Higiene y manipulación de alimentos, cocina base rentable, panadería/repostería, costeo de recetas y ventas por delivery.",
+      "ingresosRapidos": "Emprendimiento de comidas, repostería por pedido, catering familiar y dark kitchen.",
+      "notaResponsable": "BPM, cadena de frío, prevención de quemaduras, cortes y control de gas.",
+      "driveUrl": "https://drive.google.com/drive/folders/1ULrnD8_NShVJ_kFQtK72UCkTqsDd013N",
+      "semestres": [
+        { "num": 1, "nivel": "Básico",   "titulo": "S1 — Básico",   "resumen": "Higiene y Cocina Base" },
+        { "num": 2, "nivel": "Auxiliar", "titulo": "S2 — Auxiliar", "resumen": "Panadería y Repostería" },
+        { "num": 3, "nivel": "Medio I",  "titulo": "S3 — Medio I",  "resumen": "Costeo, Menú y Conservación" },
+        { "num": 4, "nivel": "Medio II", "titulo": "S4 — Medio II", "resumen": "Negocio, Empaque y Delivery" }
+      ]
+    },
+    {
+      "numero": "12",
+      "codigo": "BEL",
+      "area": "C",
+      "nombre": "Belleza Integral, Barbería y Estética",
+      "nombreCorto": "Belleza y Barbería",
+      "icono": "sparkles",
+      "estado": "ola2",
+      "estadoLabel": "OLA 2",
+      "badgeDetalle": "Próximamente · Ola 2",
+      "enfoque": "Bioseguridad, corte clásico y barbería, peinados, colorimetría básica, uñas, maquillaje social y cuidado facial básico.",
+      "ingresosRapidos": "Atención a domicilio, barbería/salón propio y venta de paquetes para eventos.",
+      "notaResponsable": "Esterilización de herramientas, prueba de alergias y ventilación con químicos.",
+      "driveUrl": "https://drive.google.com/drive/folders/1j0NNpiE3RtwVz0vjWiO-fSWKx_No7-B5",
+      "semestres": [
+        { "num": 1, "nivel": "Básico",   "titulo": "S1 — Básico",   "resumen": "Bioseguridad y Cuidado" },
+        { "num": 2, "nivel": "Auxiliar", "titulo": "S2 — Auxiliar", "resumen": "Corte, Barbería y Peinado" },
+        { "num": 3, "nivel": "Medio I",  "titulo": "S3 — Medio I",  "resumen": "Uñas y Maquillaje Social" },
+        { "num": 4, "nivel": "Medio II", "titulo": "S4 — Medio II", "resumen": "Colorimetría y Salón Propio" }
+      ]
+    },
+    {
+      "numero": "13",
+      "codigo": "MUS",
+      "area": "D",
+      "nombre": "Música, Sonido y Producción Digital",
+      "nombreCorto": "Música y Sonido",
+      "icono": "music",
+      "estado": "ola3",
+      "estadoLabel": "OLA 3",
+      "badgeDetalle": "Próximamente · Ola 3",
+      "enfoque": "Ritmo y teoría musical práctica, guitarra/teclado inicial, audio en vivo básico, grabación casera y mezcla digital.",
+      "ingresosRapidos": "Clases iniciales, música en eventos, apoyo técnico de sonido y producción de pistas/jingles.",
+      "notaResponsable": "Cuidado auditivo (límites de volumen) y manejo seguro de cables y equipos.",
+      "driveUrl": "https://drive.google.com/drive/folders/1T0QzqtROySCLKj3b6XbStA8wbjlbTW8s",
+      "semestres": [
+        { "num": 1, "nivel": "Básico",   "titulo": "S1 — Básico",   "resumen": "Ritmo y Teoría Práctica" },
+        { "num": 2, "nivel": "Auxiliar", "titulo": "S2 — Auxiliar", "resumen": "Instrumento Base y Canto" },
+        { "num": 3, "nivel": "Medio I",  "titulo": "S3 — Medio I",  "resumen": "Audio en Vivo y Micrófonos" },
+        { "num": 4, "nivel": "Medio II", "titulo": "S4 — Medio II", "resumen": "Grabación y Producción Digital" }
+      ]
+    },
+    {
+      "numero": "14",
+      "codigo": "FOT",
+      "area": "D",
+      "nombre": "Fotografía, Video y Edición Profesional",
+      "nombreCorto": "Fotografía y Video",
+      "icono": "camera",
+      "estado": "ola3",
+      "estadoLabel": "OLA 3",
+      "badgeDetalle": "Próximamente · Ola 3",
+      "enfoque": "Manejo de cámara/celular, luz y composición, fotografía de producto y eventos, grabación de video y edición profesional.",
+      "ingresosRapidos": "Cobertura de eventos, sesiones para tiendas, reels publicitarios y edición freelance.",
+      "notaResponsable": "Consentimiento de imagen, respaldo de archivos y cuidado de baterías/equipos.",
+      "driveUrl": "https://drive.google.com/drive/folders/1QeWFUdtamJKJLPkKnVUjl-ydlz3osFH2",
+      "semestres": [
+        { "num": 1, "nivel": "Básico",   "titulo": "S1 — Básico",   "resumen": "Luz, Encuadre y Celular" },
+        { "num": 2, "nivel": "Auxiliar", "titulo": "S2 — Auxiliar", "resumen": "Fotografía de Producto" },
+        { "num": 3, "nivel": "Medio I",  "titulo": "S3 — Medio I",  "resumen": "Video, Audio y Estabilización" },
+        { "num": 4, "nivel": "Medio II", "titulo": "S4 — Medio II", "resumen": "Edición Pro y Portafolio" }
+      ]
+    },
+    {
+      "numero": "15",
+      "codigo": "VET",
+      "area": "D",
+      "nombre": "Auxiliar Veterinario y Estética Canina",
+      "nombreCorto": "Auxiliar Veterinario",
+      "icono": "paw-print",
+      "estado": "ola3",
+      "estadoLabel": "OLA 3",
+      "badgeDetalle": "Próximamente · Ola 3",
+      "enfoque": "Bienestar animal, higiene, nutrición básica, peluquería y estética canina, manejo seguro y primeros auxilios de apoyo.",
+      "ingresosRapidos": "Peluquería canina, cuidado/paseo de mascotas y apoyo administrativo en veterinarias.",
+      "notaResponsable": "Alcance auxiliar: NO diagnostica, medica ni realiza cirugías (solo médico veterinario).",
+      "driveUrl": "https://drive.google.com/drive/folders/1SbS1G0UpXdX8C42RqRajpLadPFwaLG8m",
+      "semestres": [
+        { "num": 1, "nivel": "Básico",   "titulo": "S1 — Básico",   "resumen": "Anatomía y Bienestar" },
+        { "num": 2, "nivel": "Auxiliar", "titulo": "S2 — Auxiliar", "resumen": "Higiene y Estética Canina" },
+        { "num": 3, "nivel": "Medio I",  "titulo": "S3 — Medio I",  "resumen": "Nutrición y Manejo Seguro" },
+        { "num": 4, "nivel": "Medio II", "titulo": "S4 — Medio II", "resumen": "Apoyo Clínico y Negocio" }
+      ]
+    },
+    {
+      "numero": "16",
+      "codigo": "FIS",
+      "area": "D",
+      "nombre": "Masoterapia y Asistente en Rehabilitación",
+      "nombreCorto": "Masoterapia y Bienestar",
+      "icono": "heart-handshake",
+      "estado": "ola3",
+      "estadoLabel": "OLA 3",
+      "badgeDetalle": "Próximamente · Ola 3",
+      "enfoque": "Anatomía funcional básica, ergonomía, masoterapia relajante/deportiva, estiramientos suaves y apoyo al adulto mayor.",
+      "ingresosRapidos": "Servicios de masaje de bienestar, ergonomía laboral y acompañamiento físico preventivo.",
+      "notaResponsable": "Enfoque de bienestar: NO reemplaza diagnóstico ni terapia de fisioterapeuta/médico.",
+      "driveUrl": "https://drive.google.com/drive/folders/1Cne_eAdaV3Oq_jIum5T30K3bfFb97o8n",
+      "semestres": [
+        { "num": 1, "nivel": "Básico",   "titulo": "S1 — Básico",   "resumen": "Anatomía y Postura" },
+        { "num": 2, "nivel": "Auxiliar", "titulo": "S2 — Auxiliar", "resumen": "Masaje Relajante y Ética" },
+        { "num": 3, "nivel": "Medio I",  "titulo": "S3 — Medio I",  "resumen": "Masaje Deportivo y Estiramiento" },
+        { "num": 4, "nivel": "Medio II", "titulo": "S4 — Medio II", "resumen": "Bienestar y Emprendimiento" }
+      ]
+    }
+  ]
+}

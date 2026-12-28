@@ -290,7 +290,7 @@ function renderMods(idx) {
                   }
                   
                   return `
-                  <div class="mat-btn ${isActive ? 'active-mat' : ''}" id="btn-${mi}-${tIdx+1}-${tipo.id}" style="${bgStyle}" data-bg="../${bgImgToUse || ''}" ${onClick} style="cursor:${isActive ? 'pointer':'default'}">
+                  <div class="mat-btn ${isActive ? 'active-mat' : ''}" id="btn-${mi}-${tIdx+1}-${tipo.id}" style="${bgStyle}cursor:${isActive ? 'pointer':'default'};" data-bg="../${bgImgToUse || ''}" ${onClick}>
                     <div class="mat-icon">${tipo.ico}</div>
                     <div class="mat-title">${tipo.lbl}</div>
                   </div>
@@ -399,7 +399,7 @@ async function cambiarPass() {
 
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('../sw.js').then(registration => {
+    navigator.serviceWorker.register('../instalar/sw.js').then(registration => {
       console.log('SW registrado: ', registration.scope);
     }).catch(err => {
       console.log('Fallo registro SW: ', err);

@@ -1,0 +1,590 @@
+{
+  "codigo": "SIS",
+  "nota": "Malla base migrada desde js/caratulas_db.js (4 semestres, 20 módulos). Los códigos únicos siguen el estándar SIS-S[1..4]-M[1..5]-T[1..4].",
+  "semestres": [
+    {
+      "num": 1,
+      "nombre": "TÉCNICO BÁSICO, 1er Semestre",
+      "modulos": [
+        {
+          "num": 1,
+          "codigo": "SIS-S1-M1",
+          "etiqueta": "MÓDULO I",
+          "titulo": "TALLER DE SISTEMAS OPERATIVOS I",
+          "temas": [
+            {
+              "num": 1,
+              "codigo": "SIS-S1-M1-T1",
+              "titulo": "Introducción a los sistemas operativos"
+            },
+            {
+              "num": 2,
+              "codigo": "SIS-S1-M1-T2",
+              "titulo": "Máquinas virtuales y Emulación"
+            },
+            {
+              "num": 3,
+              "codigo": "SIS-S1-M1-T3",
+              "titulo": "Administración de recursos de hardware"
+            },
+            {
+              "num": 4,
+              "codigo": "SIS-S1-M1-T4",
+              "titulo": "Administración de plataforma Windows"
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "codigo": "SIS-S1-M2",
+          "etiqueta": "MÓDULO II",
+          "titulo": "MATEMÁTICA PARA LA INFORMÁTICA",
+          "temas": [
+            {
+              "num": 1,
+              "codigo": "SIS-S1-M2-T1",
+              "titulo": "Fundamentos y Sistemas de Numeración"
+            },
+            {
+              "num": 2,
+              "codigo": "SIS-S1-M2-T2",
+              "titulo": "Lógica Matemática y Álgebra Booleana"
+            },
+            {
+              "num": 3,
+              "codigo": "SIS-S1-M2-T3",
+              "titulo": "Teoría de Conjuntos, Relaciones y Funciones"
+            },
+            {
+              "num": 4,
+              "codigo": "SIS-S1-M2-T4",
+              "titulo": "Sucesiones y series numéricas"
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "codigo": "SIS-S1-M3",
+          "etiqueta": "MÓDULO III",
+          "titulo": "PROGRAMACIÓN I-A",
+          "temas": [
+            {
+              "num": 1,
+              "codigo": "SIS-S1-M3-T1",
+              "titulo": "Diseño de algoritmos"
+            },
+            {
+              "num": 2,
+              "codigo": "SIS-S1-M3-T2",
+              "titulo": "Lenguaje de programación e IDEs"
+            },
+            {
+              "num": 3,
+              "codigo": "SIS-S1-M3-T3",
+              "titulo": "Estructuras básicas de control"
+            },
+            {
+              "num": 4,
+              "codigo": "SIS-S1-M3-T4",
+              "titulo": "Resolución de Problemas y Pruebas de Escritorio"
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "codigo": "SIS-S1-M4",
+          "etiqueta": "MÓDULO IV",
+          "titulo": "HARDWARE DE COMPUTADORAS I",
+          "temas": [
+            {
+              "num": 1,
+              "codigo": "SIS-S1-M4-T1",
+              "titulo": "Evolución y generación de computadoras"
+            },
+            {
+              "num": 2,
+              "codigo": "SIS-S1-M4-T2",
+              "titulo": "Arquitectura y Partes de una computadora"
+            },
+            {
+              "num": 3,
+              "codigo": "SIS-S1-M4-T3",
+              "titulo": "Instalación de sistemas operativos y software"
+            },
+            {
+              "num": 4,
+              "codigo": "SIS-S1-M4-T4",
+              "titulo": "Internet de las cosas (IoT)"
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "codigo": "SIS-S1-M5",
+          "etiqueta": "MÓDULO V",
+          "titulo": "EMERGENTE I (INTELIGENCIA ARTIFICIAL BÁSICA)",
+          "temas": [
+            {
+              "num": 1,
+              "codigo": "SIS-S1-M5-T1",
+              "titulo": "Fundamentos de la Inteligencia Artificial"
+            },
+            {
+              "num": 2,
+              "codigo": "SIS-S1-M5-T2",
+              "titulo": "Uso incorrecto de la IA en la informática"
+            },
+            {
+              "num": 3,
+              "codigo": "SIS-S1-M5-T3",
+              "titulo": "Limitaciones tecnológicas de la IA actual"
+            },
+            {
+              "num": 4,
+              "codigo": "SIS-S1-M5-T4",
+              "titulo": "Uso responsable y ético como futuros profesionales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "nombre": "TÉCNICO AUXILIAR, 2do Semestre",
+      "modulos": [
+        {
+          "num": 1,
+          "codigo": "SIS-S2-M1",
+          "etiqueta": "MÓDULO VI",
+          "titulo": "TALLER DE SISTEMAS OPERATIVOS II",
+          "temas": [
+            {
+              "num": 1,
+              "codigo": "SIS-S2-M1-T1",
+              "titulo": "Administración plataforma Linux"
+            },
+            {
+              "num": 2,
+              "codigo": "SIS-S2-M1-T2",
+              "titulo": "Contenedores y Virtualización Ligera"
+            },
+            {
+              "num": 3,
+              "codigo": "SIS-S2-M1-T3",
+              "titulo": "Utilitarios de Sistema"
+            },
+            {
+              "num": 4,
+              "codigo": "SIS-S2-M1-T4",
+              "titulo": "Seguridad y Gestión de Redes en Linux"
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "codigo": "SIS-S2-M2",
+          "etiqueta": "MÓDULO VII",
+          "titulo": "OFIMÁTICA Y TECNOLOGÍA MULTIMEDIA I",
+          "temas": [
+            {
+              "num": 1,
+              "codigo": "SIS-S2-M2-T1",
+              "titulo": "Procesador de texto avanzado"
+            },
+            {
+              "num": 2,
+              "codigo": "SIS-S2-M2-T2",
+              "titulo": "Hoja de cálculo avanzado"
+            },
+            {
+              "num": 3,
+              "codigo": "SIS-S2-M2-T3",
+              "titulo": "Presentaciones interactivas"
+            },
+            {
+              "num": 4,
+              "codigo": "SIS-S2-M2-T4",
+              "titulo": "Herramientas Colaborativas en la Nube"
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "codigo": "SIS-S2-M3",
+          "etiqueta": "MÓDULO VIII",
+          "titulo": "PROGRAMACIÓN I-B",
+          "temas": [
+            {
+              "num": 1,
+              "codigo": "SIS-S2-M3-T1",
+              "titulo": "Estructuras Iterativas (Bucles)"
+            },
+            {
+              "num": 2,
+              "codigo": "SIS-S2-M3-T2",
+              "titulo": "Programación modular"
+            },
+            {
+              "num": 3,
+              "codigo": "SIS-S2-M3-T3",
+              "titulo": "Estructuras de Datos Estáticas"
+            },
+            {
+              "num": 4,
+              "codigo": "SIS-S2-M3-T4",
+              "titulo": "Introducción a la Programación Orientada a Objetos"
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "codigo": "SIS-S2-M4",
+          "etiqueta": "MÓDULO IX",
+          "titulo": "HARDWARE DE COMPUTADORAS II",
+          "temas": [
+            {
+              "num": 1,
+              "codigo": "SIS-S2-M4-T1",
+              "titulo": "Software de mantenimiento e imágenes de sistema"
+            },
+            {
+              "num": 2,
+              "codigo": "SIS-S2-M4-T2",
+              "titulo": "Mantenimiento preventivo"
+            },
+            {
+              "num": 3,
+              "codigo": "SIS-S2-M4-T3",
+              "titulo": "Mantenimiento correctivo"
+            },
+            {
+              "num": 4,
+              "codigo": "SIS-S2-M4-T4",
+              "titulo": "Principios de electrónica aplicados"
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "codigo": "SIS-S2-M5",
+          "etiqueta": "MÓDULO X",
+          "titulo": "EMERGENTE II (PROMPTS BÁSICOS)",
+          "temas": [
+            {
+              "num": 1,
+              "codigo": "SIS-S2-M5-T1",
+              "titulo": "Fundamentos de Prompts"
+            },
+            {
+              "num": 2,
+              "codigo": "SIS-S2-M5-T2",
+              "titulo": "Prompts para tareas ofimáticas y soporte técnico"
+            },
+            {
+              "num": 3,
+              "codigo": "SIS-S2-M5-T3",
+              "titulo": "Errores comunes en Modelos de Lenguaje"
+            },
+            {
+              "num": 4,
+              "codigo": "SIS-S2-M5-T4",
+              "titulo": "Buenas prácticas y refinamiento"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "nombre": "TÉCNICO MEDIO I,3er Semestre",
+      "modulos": [
+        {
+          "num": 1,
+          "codigo": "SIS-S3-M1",
+          "etiqueta": "MÓDULO XI",
+          "titulo": "INGLÉS TÉCNICO",
+          "temas": [
+            {
+              "num": 1,
+              "codigo": "SIS-S3-M1-T1",
+              "titulo": "Estructuras Gramaticales y Entorno Personal"
+            },
+            {
+              "num": 2,
+              "codigo": "SIS-S3-M1-T2",
+              "titulo": "Vocabulario de Informática e Internet"
+            },
+            {
+              "num": 3,
+              "codigo": "SIS-S3-M1-T3",
+              "titulo": "Inglés para Programación y Sistemas de Medida"
+            },
+            {
+              "num": 4,
+              "codigo": "SIS-S3-M1-T4",
+              "titulo": "Seguridad Industrial y Manuales Técnicos"
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "codigo": "SIS-S3-M2",
+          "etiqueta": "MÓDULO XII",
+          "titulo": "DISEÑO Y PROGRAMACIÓN WEB I-A",
+          "temas": [
+            {
+              "num": 1,
+              "codigo": "SIS-S3-M2-T1",
+              "titulo": "Introducción al diseño web"
+            },
+            {
+              "num": 2,
+              "codigo": "SIS-S3-M2-T2",
+              "titulo": "HTML (Lenguaje de marcas de hipertexto)"
+            },
+            {
+              "num": 3,
+              "codigo": "SIS-S3-M2-T3",
+              "titulo": "CSS (Hojas de estilo en cascada)"
+            },
+            {
+              "num": 4,
+              "codigo": "SIS-S3-M2-T4",
+              "titulo": "Diseño Responsivo y Frameworks Básicos"
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "codigo": "SIS-S3-M3",
+          "etiqueta": "MÓDULO XIII",
+          "titulo": "PROGRAMACIÓN I-C",
+          "temas": [
+            {
+              "num": 1,
+              "codigo": "SIS-S3-M3-T1",
+              "titulo": "Programación Orientada a Objetos (POO Avanzada)"
+            },
+            {
+              "num": 2,
+              "codigo": "SIS-S3-M3-T2",
+              "titulo": "Modelado de Software"
+            },
+            {
+              "num": 3,
+              "codigo": "SIS-S3-M3-T3",
+              "titulo": "Estructuras de Datos Lineales"
+            },
+            {
+              "num": 4,
+              "codigo": "SIS-S3-M3-T4",
+              "titulo": "Listas Enlazadas y Colecciones"
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "codigo": "SIS-S3-M4",
+          "etiqueta": "MÓDULO XIV",
+          "titulo": "OFIMÁTICA Y TECNOLOGÍA MULTIMEDIA II",
+          "temas": [
+            {
+              "num": 1,
+              "codigo": "SIS-S3-M4-T1",
+              "titulo": "Edición de audio digital"
+            },
+            {
+              "num": 2,
+              "codigo": "SIS-S3-M4-T2",
+              "titulo": "Edición de video"
+            },
+            {
+              "num": 3,
+              "codigo": "SIS-S3-M4-T3",
+              "titulo": "Tratamiento de imágenes"
+            },
+            {
+              "num": 4,
+              "codigo": "SIS-S3-M4-T4",
+              "titulo": "Producción multimedia integral"
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "codigo": "SIS-S3-M5",
+          "etiqueta": "MÓDULO XV",
+          "titulo": "EMPRENDIMIENTO PRODUCTIVO E IA APLICADA",
+          "temas": [
+            {
+              "num": 1,
+              "codigo": "SIS-S3-M5-T1",
+              "titulo": "Emprendimiento Productivo en Tecnología"
+            },
+            {
+              "num": 2,
+              "codigo": "SIS-S3-M5-T2",
+              "titulo": "Prompt Estructurado para Resolución Lógica"
+            },
+            {
+              "num": 3,
+              "codigo": "SIS-S3-M5-T3",
+              "titulo": "Uso de IA en Programación y Desarrollo"
+            },
+            {
+              "num": 4,
+              "codigo": "SIS-S3-M5-T4",
+              "titulo": "Mejora de Resultados mediante Técnicas de Prompting"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "nombre": "TÉCNICO MEDIO II, 4to Semestre",
+      "modulos": [
+        {
+          "num": 1,
+          "codigo": "SIS-S4-M1",
+          "etiqueta": "MÓDULO XVI",
+          "titulo": "REDES DE COMPUTADORAS I",
+          "temas": [
+            {
+              "num": 1,
+              "codigo": "SIS-S4-M1-T1",
+              "titulo": "Fundamentos y Topologías de Red"
+            },
+            {
+              "num": 2,
+              "codigo": "SIS-S4-M1-T2",
+              "titulo": "Medios de Transmisión, Dispositivos y Modelos"
+            },
+            {
+              "num": 3,
+              "codigo": "SIS-S4-M1-T3",
+              "titulo": "Direccionamiento IP y Subredes"
+            },
+            {
+              "num": 4,
+              "codigo": "SIS-S4-M1-T4",
+              "titulo": "Protocolos y Servicios en TCP_IP"
+            }
+          ]
+        },
+        {
+          "num": 2,
+          "codigo": "SIS-S4-M2",
+          "etiqueta": "MÓDULO XVII",
+          "titulo": "DISEÑO Y PROGRAMACIÓN WEB I-B",
+          "temas": [
+            {
+              "num": 1,
+              "codigo": "SIS-S4-M2-T1",
+              "titulo": "Programación Frontend con JavaScript"
+            },
+            {
+              "num": 2,
+              "codigo": "SIS-S4-M2-T2",
+              "titulo": "Desarrollo de aplicaciones Backend"
+            },
+            {
+              "num": 3,
+              "codigo": "SIS-S4-M2-T3",
+              "titulo": "Consumo e Integración de APIs"
+            },
+            {
+              "num": 4,
+              "codigo": "SIS-S4-M2-T4",
+              "titulo": "Administración y publicación de sitios web"
+            }
+          ]
+        },
+        {
+          "num": 3,
+          "codigo": "SIS-S4-M3",
+          "etiqueta": "MÓDULO XVIII",
+          "titulo": "BASE DE DATOS I",
+          "temas": [
+            {
+              "num": 1,
+              "codigo": "SIS-S4-M3-T1",
+              "titulo": "Introducción a Bases de Datos"
+            },
+            {
+              "num": 2,
+              "codigo": "SIS-S4-M3-T2",
+              "titulo": "Diseño Conceptual_ Modelo Entidad-Relación (E-R)"
+            },
+            {
+              "num": 3,
+              "codigo": "SIS-S4-M3-T3",
+              "titulo": "Diseño Lógico y Normalización"
+            },
+            {
+              "num": 4,
+              "codigo": "SIS-S4-M3-T4",
+              "titulo": "Lenguaje SQL y Software para Bases de Datos"
+            }
+          ]
+        },
+        {
+          "num": 4,
+          "codigo": "SIS-S4-M4",
+          "etiqueta": "MÓDULO XIX",
+          "titulo": "PROGRAMACIÓN MÓVIL I",
+          "temas": [
+            {
+              "num": 1,
+              "codigo": "SIS-S4-M4-T1",
+              "titulo": "Introducción a las Tecnologías Móviles"
+            },
+            {
+              "num": 2,
+              "codigo": "SIS-S4-M4-T2",
+              "titulo": "Arquitectura y Componentes para el Desarrollo"
+            },
+            {
+              "num": 3,
+              "codigo": "SIS-S4-M4-T3",
+              "titulo": "Diseño de Interfaz (UI) y Experiencia de Usuario (UX)"
+            },
+            {
+              "num": 4,
+              "codigo": "SIS-S4-M4-T4",
+              "titulo": "Aplicación práctica y conexión IoT (Microcontroladores)"
+            }
+          ]
+        },
+        {
+          "num": 5,
+          "codigo": "SIS-S4-M5",
+          "etiqueta": "MÓDULO XX",
+          "titulo": "MODALIDADES DE GRADUACIÓN Y PROYECTO FINAL",
+          "temas": [
+            {
+              "num": 1,
+              "codigo": "SIS-S4-M5-T1",
+              "titulo": "Reglamentación y Elección de Modalidad"
+            },
+            {
+              "num": 2,
+              "codigo": "SIS-S4-M5-T2",
+              "titulo": "Planificación del Proyecto Tecnológico asistido por IA"
+            },
+            {
+              "num": 3,
+              "codigo": "SIS-S4-M5-T3",
+              "titulo": "Desarrollo y Generación Estructural con IA"
+            },
+            {
+              "num": 4,
+              "codigo": "SIS-S4-M5-T4",
+              "titulo": "Iteración, Refinamiento y Defensa Final"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

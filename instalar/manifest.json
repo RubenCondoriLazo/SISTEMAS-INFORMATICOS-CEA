@@ -1,11 +1,11 @@
 {
-  "name": "CEA Sist Informaticos",
-  "short_name": "CEA Sist Informaticos",
+  "name": "EduConnectRubén — 16 Carreras",
+  "short_name": "EduConnectRubén",
   "start_url": "/index.html",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "rgb(12, 141, 8)",
+  "background_color": "#f8f6f3",
+  "theme_color": "#991b1b",
   "icons": [
     {
       "src": "icon-192.png",
